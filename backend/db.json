@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "1768288436900",
+      "name": "praveen",
+      "email": "praveen@gmail.com",
+      "password": "praveen12",
+      "role": "customer"
+    },
+    {
+      "id": "1768800034137",
+      "name": "Gokul",
+      "email": "gokul@gmail.com",
+      "password": "gokul12",
+      "role": "customer"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "1",
+      "name": "Honda Civic",
+      "type": "Car",
+      "price": 450,
+      "available": true,
+      "image": "https://www.carandbike.com/_next/image?url=https%3A%2F%2Fimages.carandbike.com%2Fcar-images%2Flarge%2Fhonda%2Fcivic%2Fhonda-civic.jpg%3Fv%3D21&w=1600&q=75"
+    },
+    {
+      "id": "2",
+      "name": "Toyota Corolla",
+      "type": "Car",
+      "price": 325.5,
+      "available": true,
+      "image": "https://img.autocarindia.com/Reviews/_DSC8730-copy.jpg?w=700&c=0"
+    },
+    {
+      "id": "3",
+      "name": "KTM Duke 390",
+      "type": "Bike",
+      "price": 550,
+      "available": false,
+      "image": "https://superbikestore.in/cdn/shop/products/163815J720_390_DUKE_2017_R77_3_4_TI_CF_CF_2Gray_2048x2048_e1b1119e-9735-45e5-9aa7-49a88f98057c.jpg?v=1577785333"
+    },
+    {
+      "id": "4",
+      "name": "Tesla Model 3",
+      "type": "Car",
+      "price": 455,
+      "available": true,
+      "image": "https://media.drivingelectric.com/image/private/s--X-WVjvBW--/f_auto,t_content-image-full-desktop@1/v1698686429/drivingelectric/2023-10/Tesla%20Model%203%20facelift%201_awovfc.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Ford Mustang",
+      "type": "Car",
+      "price": 265,
+      "available": true,
+      "image": "https://imgd.aeplcdn.com/664x374/cw/ec/23766/Ford-Mustang-Exterior-126883.jpg?wm=0&q=80"
+    },
+    {
+      "id": "6",
+      "name": "BMW X5",
+      "type": "Car",
+      "price": 320,
+      "available": true,
+      "image": "https://images.hgmsites.net/med/2025-bmw-x5-sdrive40i-sports-activity-vehicle-angular-front-exterior-view_100927280_m.webp"
+    },
+    {
+      "id": "7",
+      "name": "Audi A6",
+      "type": "Car",
+      "price": 210,
+      "available": true,
+      "image": "https://cdni.autocarindia.com/ExtraImages/20180314104518_Audi-A6-front-three-fourth-.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Mercedes-Benz C-Class",
+      "type": "Car",
+      "price": 105,
+      "available": true,
+      "image": "https://financialexpresswpcontent.s3.amazonaws.com/uploads/2018/06/2018-Mercedes-C-Class-facelift-medium.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Kawasaki Ninja",
+      "type": "Bike",
+      "price": 220,
+      "available": true,
+      "image": "https://cdn.bikedekho.com/processedimages/kawasaki/kawasaki-ninja-zx-10r/source/kawasaki-ninja-zx-10r68e8e427b3819.jpg?tr=w-360"
+    },
+    {
+      "id": "10",
+      "name": "Suzuki GSX-R",
+      "type": "Bike",
+      "price": 185,
+      "available": true,
+      "image": "https://m.media-amazon.com/images/I/81kEeV81nSL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Ducati Monster",
+      "type": "Bike",
+      "price": 160,
+      "available": true,
+      "image": "https://images.bikeexif.com/2019/10/custom-ducati-monster-797-1.jpg"
+    },
+    {
+      "id": "12",
+      "name": "Yamaha MT-15",
+      "type": "Bike",
+      "price": 110,
+      "available": true,
+      "image": "https://images.overdrive.in/wp-content/uploads/2022/04/2022-Yamaha-MT15-V2.0_2-900x506.jpg"
+    },
+    {
+      "id": "13",
+      "name": "KTM RC 200",
+      "type": "Bike",
+      "price": 55,
+      "available": true,
+      "image": "https://imgd.aeplcdn.com/664x374/n/bw/models/colors/ktm-select-model-gp-editiond-1670826275682.png?q=80"
+    },
+    {
+      "id": "14",
+      "name": "Audi A6",
+      "type": "Car",
+      "price": 105,
+      "available": true,
+      "image": "https://cdni.autocarindia.com/ExtraImages/20180314104518_Audi-A6-front-three-fourth-.jpg"
+    },
+    {
+      "id": "15",
+      "name": "Mercedes-Benz C-Class",
+      "type": "Car",
+      "price": 265,
+      "available": true,
+      "image": "https://financialexpresswpcontent.s3.amazonaws.com/uploads/2018/06/2018-Mercedes-C-Class-facelift-medium.jpg"
+    },
+    {
+      "id": "16",
+      "name": "Kawasaki Ninja",
+      "type": "Bike",
+      "price": 170,
+      "available": true,
+      "image": "https://cdn.bikedekho.com/processedimages/kawasaki/kawasaki-ninja-zx-10r/source/kawasaki-ninja-zx-10r68e8e427b3819.jpg?tr=w-360"
+    },
+    {
+      "id": "17",
+      "name": "Suzuki GSX-R",
+      "type": "Bike",
+      "price": 395,
+      "available": true,
+      "image": "https://m.media-amazon.com/images/I/81kEeV81nSL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "18",
+      "name": "Ducati Monster",
+      "type": "Bike",
+      "price": 485,
+      "available": true,
+      "image": "https://images.bikeexif.com/2019/10/custom-ducati-monster-797-1.jpg"
+    },
+    {
+      "id": "19",
+      "name": "Yamaha MT-15",
+      "type": "Bike",
+      "price": 310,
+      "available": true,
+      "image": "https://images.overdrive.in/wp-content/uploads/2022/04/2022-Yamaha-MT15-V2.0_2-900x506.jpg"
+    },
+    {
+      "id": "20",
+      "name": "Royal Enfield Classic 350",
+      "type": "Bike",
+      "price": 520,
+      "available": true,
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/--redditch1738919737719.jpg?q=80"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "80cd",
+      "userId": 1768800034137,
+      "userName": "Gokul",
+      "vehicleId": "3",
+      "vehicleName": "KTM Duke 390",
+      "bookerName": "Smith",
+      "phoneNumber": "9876543210",
+      "duration": 10,
+      "unit": "hours",
+      "totalPrice": 229.17,
+      "status": "BOOKED"
+    }
+  ]
+}
